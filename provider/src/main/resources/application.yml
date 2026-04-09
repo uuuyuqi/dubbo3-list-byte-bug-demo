@@ -2,12 +2,15 @@ spring:
   application:
     name: dubbo-demo-provider
 
+server:
+  port: 8083
+
 dubbo:
   application:
     name: dubbo-demo-provider
   protocol:
-    name: dubbo
-    port: 20880
+    name: tri
+    port: 50051
     serialization: hessian2
   registry:
     address: nacos://127.0.0.1:8848
