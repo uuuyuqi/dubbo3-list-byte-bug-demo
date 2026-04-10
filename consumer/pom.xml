@@ -19,8 +19,7 @@
 
     <properties>
         <java.version>17</java.version>
-        <!--        <dubbo.version>3.2.19.3-aliyun</dubbo.version>-->
-        <dubbo.version>3.3.7-qh-SNAPSHOT</dubbo.version>
+        <dubbo.version>3.3.6</dubbo.version>
         <hessian.version>3.2.13-aliyun-field-2</hessian.version>
         <spring-framework.version>6.1.5</spring-framework.version>
         <jackson-bom.version>2.15.4</jackson-bom.version>
